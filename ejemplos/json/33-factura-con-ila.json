@@ -1,0 +1,35 @@
+{
+  "tipo_dte": 33,
+  "fecha_emision": "2026-08-21",
+  "receptor": {
+    "rut": "76354771",
+    "dv": "K",
+    "razon_social": "Distribuidora de Licores SpA",
+    "giro": "Venta mayorista de bebidas alcohólicas",
+    "direccion": "Av. Matta 1234",
+    "comuna": "Santiago",
+    "ciudad": "Santiago"
+  },
+  "items": [
+    {
+      "nombre": "Pisco 40° 750cc",
+      "cantidad": 10,
+      "precio_unitario": 10000,
+      "monto_item": 100000,
+      "cod_imp_adic": 24
+    }
+  ],
+  "totales": {
+    "monto_neto": 100000,
+    "monto_iva": 19000,
+    "tasa_iva": 19,
+    "monto_total": 150500,
+    "impuestos_adicionales": [
+      {
+        "tipo_imp": 24,
+        "tasa_imp": 31.5,
+        "monto_imp": 31500
+      }
+    ]
+  }
+}

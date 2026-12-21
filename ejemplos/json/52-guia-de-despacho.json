@@ -1,0 +1,38 @@
+{
+  "tipo_dte": 52,
+  "fecha_emision": "2026-06-11",
+  "ind_traslado": 1,
+  "tipo_despacho": 2,
+  "receptor": {
+    "rut": "12345678",
+    "dv": "5",
+    "razon_social": "Cliente Ejemplo SpA",
+    "direccion": "Av. Los Leones 1234",
+    "comuna": "Providencia"
+  },
+  "items": [
+    {
+      "nombre": "Mercadería",
+      "cantidad": 10,
+      "precio_unitario": 5000,
+      "monto_item": 50000
+    }
+  ],
+  "totales": {
+    "monto_neto": 50000,
+    "monto_iva": 9500,
+    "monto_total": 59500
+  },
+  "transportista": {
+    "patente": "ABCD12",
+    "rut_trans": "76543210",
+    "dv_trans": "3",
+    "dir_dest": "Bodega Central 2",
+    "cmna_dest": "Maipú",
+    "ciudad_dest": "Santiago",
+    "patente_carro": "XY1234",
+    "fecha_salida": "2026-11-02",
+    "hora_salida": "08:30",
+    "fecha_llegada": "2026-11-03"
+  }
+}

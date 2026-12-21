@@ -1,0 +1,41 @@
+{
+  "tipo_dte": 110,
+  "fecha_emision": "2026-06-11",
+  "receptor": {
+    "rut": "55555555",
+    "dv": "5",
+    "razon_social": "FOREIGN BUYER LLC",
+    "giro": "Importador",
+    "direccion": "1 Main St",
+    "comuna": "Miami",
+    "ciudad": "Miami"
+  },
+  "items": [
+    {
+      "nombre": "Vino tinto reserva 750 cc",
+      "cantidad": 100,
+      "precio_unitario": 50,
+      "monto_item": 5000
+    }
+  ],
+  "totales": {
+    "monto_exento": 5000,
+    "monto_total": 5000
+  },
+  "exportacion": {
+    "tipo_moneda": "USD",
+    "tipo_cambio": 923.23,
+    "modal_venta": "A FIRME",
+    "clausula": "FOB",
+    "tot_clausula": 5000,
+    "via_transporte": "MARITIMA",
+    "puerto_embarque": "SAN ANTONIO",
+    "puerto_desembarque": "MIAMI",
+    "total_items": 1,
+    "total_bultos": 10,
+    "tipo_bulto": "CAJAS DE CARTON",
+    "pais_receptor": "US",
+    "pais_destino": "US",
+    "forma_pago": "ANTICIPO"
+  }
+}

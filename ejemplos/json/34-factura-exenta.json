@@ -1,0 +1,25 @@
+{
+  "tipo_dte": 34,
+  "fecha_emision": "2026-06-11",
+  "receptor": {
+    "rut": "12345678",
+    "dv": "5",
+    "razon_social": "Cliente Ejemplo SpA",
+    "giro": "Educación",
+    "direccion": "Av. Siempre Viva 123",
+    "comuna": "Santiago",
+    "ciudad": "Santiago"
+  },
+  "items": [
+    {
+      "nombre": "Curso de capacitación",
+      "cantidad": 1,
+      "precio_unitario": 250000,
+      "monto_item": 250000
+    }
+  ],
+  "totales": {
+    "monto_exento": 250000,
+    "monto_total": 250000
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "tipo_dte": 61,
+  "fecha_emision": "2026-06-11",
+  "items": [
+    {
+      "nombre": "Anulación boleta N°45",
+      "cantidad": 1,
+      "precio_unitario": 1000,
+      "monto_item": 1000
+    }
+  ],
+  "totales": {
+    "monto_neto": 1000,
+    "monto_iva": 190,
+    "monto_total": 1190
+  },
+  "referencias": [
+    {
+      "tipo_dte_ref": 39,
+      "folio_ref": 45,
+      "fecha_ref": "2026-06-10",
+      "razon_ref": "Anula boleta"
+    }
+  ]
+}

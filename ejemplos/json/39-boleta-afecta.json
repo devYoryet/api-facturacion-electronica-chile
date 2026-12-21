@@ -1,0 +1,17 @@
+{
+  "tipo_dte": 39,
+  "fecha_emision": "2026-06-11",
+  "items": [
+    {
+      "nombre": "Producto",
+      "cantidad": 1,
+      "precio_unitario": 1190,
+      "monto_item": 1190
+    }
+  ],
+  "totales": {
+    "monto_neto": 1000,
+    "monto_iva": 190,
+    "monto_total": 1190
+  }
+}

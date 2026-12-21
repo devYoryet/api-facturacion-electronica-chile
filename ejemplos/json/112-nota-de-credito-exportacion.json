@@ -1,0 +1,37 @@
+{
+  "tipo_dte": 112,
+  "fecha_emision": "2026-06-11",
+  "receptor": {
+    "rut": "55555555",
+    "dv": "5",
+    "razon_social": "FOREIGN BUYER LLC",
+    "giro": "Importador",
+    "direccion": "1 Main St",
+    "comuna": "Miami"
+  },
+  "items": [
+    {
+      "nombre": "Devolución parcial",
+      "cantidad": 1,
+      "precio_unitario": 500,
+      "monto_item": 500
+    }
+  ],
+  "totales": {
+    "monto_exento": 500,
+    "monto_total": 500
+  },
+  "exportacion": {
+    "tipo_moneda": "EUR",
+    "tipo_cambio": 1010.5
+  },
+  "referencias": [
+    {
+      "tipo_dte_ref": 110,
+      "folio_ref": 4,
+      "fecha_ref": "2026-06-10",
+      "cod_ref": 3,
+      "razon_ref": "Devolución parcial"
+    }
+  ]
+}

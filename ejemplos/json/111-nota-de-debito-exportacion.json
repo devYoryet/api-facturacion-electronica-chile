@@ -1,0 +1,37 @@
+{
+  "tipo_dte": 111,
+  "fecha_emision": "2026-06-11",
+  "receptor": {
+    "rut": "55555555",
+    "dv": "5",
+    "razon_social": "FOREIGN BUYER LLC",
+    "giro": "Importador",
+    "direccion": "1 Main St",
+    "comuna": "Miami"
+  },
+  "items": [
+    {
+      "nombre": "Ajuste de flete",
+      "cantidad": 1,
+      "precio_unitario": 300,
+      "monto_item": 300
+    }
+  ],
+  "totales": {
+    "monto_exento": 300,
+    "monto_total": 300
+  },
+  "exportacion": {
+    "tipo_moneda": "USD",
+    "tipo_cambio": 923.23
+  },
+  "referencias": [
+    {
+      "tipo_dte_ref": 110,
+      "folio_ref": 4,
+      "fecha_ref": "2026-06-10",
+      "cod_ref": 3,
+      "razon_ref": "Ajuste de flete"
+    }
+  ]
+}

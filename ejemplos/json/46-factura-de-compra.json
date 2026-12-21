@@ -1,0 +1,29 @@
+{
+  "tipo_dte": 46,
+  "fecha_emision": "2026-06-11",
+  "receptor": {
+    "rut": "59292780",
+    "dv": "2",
+    "razon_social": "META PLATFORMS IRELAND LIMITED",
+    "giro": "Servicios digitales",
+    "direccion": "4 Grand Canal Square, Dublin 2, Irlanda",
+    "comuna": "Dublin"
+  },
+  "items": [
+    {
+      "nombre": "Compra a proveedor de difícil fiscalización",
+      "cantidad": 1,
+      "precio_unitario": 100000,
+      "monto_item": 100000
+    }
+  ],
+  "totales": {
+    "monto_neto": 100000,
+    "monto_iva": 19000,
+    "monto_exento": 0,
+    "tasa_iva": 19,
+    "iva_retenido": 19000,
+    "tipo_retencion": 15,
+    "monto_total": 100000
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "tipo_dte": 41,
+  "fecha_emision": "2026-06-11",
+  "items": [
+    {
+      "nombre": "Servicio exento",
+      "cantidad": 1,
+      "precio_unitario": 9000,
+      "monto_item": 9000,
+      "ind_exe": 1
+    }
+  ],
+  "totales": {
+    "monto_exento": 9000,
+    "monto_total": 9000
+  }
+}
