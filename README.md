@@ -141,13 +141,15 @@ mes?». Ver [`mcp/README.md`](mcp/README.md).
 
 ## ¿El SII tiene API?
 
-Sí, pero no es una API REST para emitir. El SII ofrece **servicios web** (SOAP/XML)
-para autenticarse con certificado digital, subir sobres de DTE y consultar su estado,
-y una API REST aparte para la boleta electrónica. Usarlos directo exige firmar XML,
-administrar folios (CAF), certificar la empresa y mantener todo eso cuando el SII
-cambia una regla. Una API como esta lo hace por ti; la guía
+Sí, pero no una sola API REST como la de un SaaS. El SII ofrece **servicios web** de estilo
+SOAP para autenticarse con certificado digital, subir sobres de DTE y consultar su estado,
+una API REST aparte para la boleta electrónica y, desde 2026, una API para consultar el
+Registro de Cesiones. Usarlos directo exige firmar XML, administrar folios (CAF), certificar
+la empresa y mantener todo eso cuando el SII cambia una regla. Una API como esta lo hace por ti.
+La guía [¿El SII tiene API?](https://www.facturador.pulsandotech.cl/guias/el-sii-tiene-api)
+explica cada servicio y el flujo de semilla, token y trackid, y
 [cómo integrar tu sistema con el SII](https://www.facturador.pulsandotech.cl/integracion-api-sii)
-explica las dos opciones.
+compara las dos opciones.
 
 ## Enlaces
 
