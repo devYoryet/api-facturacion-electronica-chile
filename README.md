@@ -139,6 +139,22 @@ El servidor MCP expone la misma API a Claude, Cursor u otro cliente MCP:
 «emite una boleta de $5.000 por consultoría», «¿qué facturas me rechazó el SII este
 mes?». Ver [`mcp/README.md`](mcp/README.md).
 
+## Como skill para tu agente (Claude Code, Codex, Cursor)
+
+[`skills/facturacion-electronica-sii/SKILL.md`](skills/facturacion-electronica-sii/SKILL.md) le
+enseña a un agente de programación a emitir y consultar DTE con esta API: validar primero en el
+sandbox, emitir con `Idempotency-Key`, seguir el estado y bajar el PDF. Lee la llave de
+`PULSANDO_API_KEY` y, con una llave `sk_live_`, pide confirmación antes de emitir.
+
+Para instalarla en Claude Code, copia la carpeta a tus skills:
+
+```bash
+git clone https://github.com/devYoryet/api-facturacion-electronica-chile.git
+cp -r api-facturacion-electronica-chile/skills/facturacion-electronica-sii ~/.claude/skills/
+```
+
+En otros agentes, copia la misma carpeta a su directorio de skills.
+
 ## ¿El SII tiene API?
 
 Sí, pero no una sola API REST como la de un SaaS. El SII ofrece **servicios web** de estilo
